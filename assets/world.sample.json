@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "name": "Neon District Blockout",
+  "ground_size": {
+    "x": 180,
+    "y": 180
+  },
+  "ground_color": "#34443D",
+  "road_color": "#30343A",
+  "roads": [
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": -30
+      },
+      "size": {
+        "x": 150,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": 0
+      },
+      "size": {
+        "x": 150,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": 30
+      },
+      "size": {
+        "x": 150,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": -30,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 150
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 150
+      }
+    },
+    {
+      "center": {
+        "x": 30,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 150
+      }
+    }
+  ],
+  "buildings": [
+    {
+      "id": "BLD-001",
+      "name": "Building 001",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 14.678628,
+        "y": 32.539192,
+        "z": 13.297002
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-002",
+      "name": "Building 002",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 13.197183,
+        "y": 39.63782,
+        "z": 14.72437
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-003",
+      "name": "Building 003",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 14.7237015,
+        "y": 37.0114,
+        "z": 15.908693
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-004",
+      "name": "Building 004",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 14.627573,
+        "y": 34.57637,
+        "z": 13.545571
+      },
+      "placeholder_color": "#786B62"
+    },
+    {
+      "id": "BLD-005",
+      "name": "Building 005",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 16.205647,
+        "y": 44.01682,
+        "z": 16.221577
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-006",
+      "name": "Building 006",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 13.536993,
+        "y": 21.74403,
+        "z": 14.530751
+      },
+      "placeholder_color": "#786B62"
+    },
+    {
+      "id": "BLD-007",
+      "name": "Building 007",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 15.936529,
+        "y": 43.510807,
+        "z": 13.188901
+      },
+      "placeholder_color": "#7B7770"
+    },
+    {
+      "id": "BLD-008",
+      "name": "Building 008",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 15.028414,
+        "y": 24.489738,
+        "z": 13.94994
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-009",
+      "name": "Building 009",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 17.016777,
+        "y": 14.38975,
+        "z": 17.48795
+      },
+      "placeholder_color": "#65736A"
+    },
+    {
+      "id": "BLD-010",
+      "name": "Building 010",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 17.21533,
+        "y": 17.153736,
+        "z": 16.85148
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-011",
+      "name": "Building 011",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 16.344439,
+        "y": 20.67737,
+        "z": 16.401815
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-012",
+      "name": "Building 012",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 16.17014,
+        "y": 40.376755,
+        "z": 15.573322
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-013",
+      "name": "Building 013",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 15.505796,
+        "y": 18.35576,
+        "z": 16.55033
+      },
+      "placeholder_color": "#65736A"
+    },
+    {
+      "id": "BLD-014",
+      "name": "Building 014",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 17.222193,
+        "y": 30.115894,
+        "z": 16.57018
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-015",
+      "name": "Building 015",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 15.039421,
+        "y": 13.329609,
+        "z": 14.282547
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-016",
+      "name": "Building 016",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 17.111849,
+        "y": 17.697659,
+        "z": 16.082039
+      },
+      "placeholder_color": "#596B73"
+    }
+  ]
+}

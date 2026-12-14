@@ -1,0 +1,665 @@
+{
+  "version": 1,
+  "name": "n2o test_001",
+  "ground_size": {
+    "x": 240,
+    "y": 240
+  },
+  "ground_color": "#34443D",
+  "road_color": "#30343A",
+  "roads": [
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": -60
+      },
+      "size": {
+        "x": 210,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": -30
+      },
+      "size": {
+        "x": 210,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": 0
+      },
+      "size": {
+        "x": 210,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": 30
+      },
+      "size": {
+        "x": 210,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.025,
+        "z": 60
+      },
+      "size": {
+        "x": 210,
+        "y": 9
+      }
+    },
+    {
+      "center": {
+        "x": -60,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 210
+      }
+    },
+    {
+      "center": {
+        "x": -30,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 210
+      }
+    },
+    {
+      "center": {
+        "x": 0,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 210
+      }
+    },
+    {
+      "center": {
+        "x": 30,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 210
+      }
+    },
+    {
+      "center": {
+        "x": 60,
+        "y": 0.026,
+        "z": 0
+      },
+      "size": {
+        "x": 9,
+        "y": 210
+      }
+    }
+  ],
+  "buildings": [
+    {
+      "id": "BLD-001",
+      "name": "Building 001",
+      "position": {
+        "x": -75,
+        "y": 0,
+        "z": -75
+      },
+      "size": {
+        "x": 14.678628,
+        "y": 32.539192,
+        "z": 13.297002
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-002",
+      "name": "Building 002",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": -75
+      },
+      "size": {
+        "x": 13.197183,
+        "y": 39.63782,
+        "z": 14.72437
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-003",
+      "name": "Building 003",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": -75
+      },
+      "size": {
+        "x": 14.7237015,
+        "y": 37.0114,
+        "z": 15.908693
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-004",
+      "name": "Building 004",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": -75
+      },
+      "size": {
+        "x": 14.627573,
+        "y": 34.57637,
+        "z": 13.545571
+      },
+      "placeholder_color": "#786B62"
+    },
+    {
+      "id": "BLD-005",
+      "name": "Building 005",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": -75
+      },
+      "size": {
+        "x": 16.205647,
+        "y": 44.01682,
+        "z": 16.221577
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-006",
+      "name": "Building 006",
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": -75
+      },
+      "size": {
+        "x": 13.536993,
+        "y": 21.74403,
+        "z": 14.530751
+      },
+      "placeholder_color": "#786B62"
+    },
+    {
+      "id": "BLD-007",
+      "name": "Building 007",
+      "position": {
+        "x": -75,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 15.936529,
+        "y": 43.510807,
+        "z": 13.188901
+      },
+      "placeholder_color": "#7B7770"
+    },
+    {
+      "id": "BLD-008",
+      "name": "Building 008",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 15.028414,
+        "y": 24.489738,
+        "z": 13.94994
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-009",
+      "name": "Building 009",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 17.016777,
+        "y": 14.38975,
+        "z": 17.48795
+      },
+      "placeholder_color": "#65736A"
+    },
+    {
+      "id": "BLD-010",
+      "name": "Building 010",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 17.21533,
+        "y": 17.153736,
+        "z": 16.85148
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-011",
+      "name": "Building 011",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 16.344439,
+        "y": 20.67737,
+        "z": 16.401815
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-012",
+      "name": "Building 012",
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": -45
+      },
+      "size": {
+        "x": 16.17014,
+        "y": 40.376755,
+        "z": 15.573322
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-013",
+      "name": "Building 013",
+      "position": {
+        "x": -75,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 15.505796,
+        "y": 18.35576,
+        "z": 16.55033
+      },
+      "placeholder_color": "#65736A"
+    },
+    {
+      "id": "BLD-014",
+      "name": "Building 014",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 17.222193,
+        "y": 30.115894,
+        "z": 16.57018
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-015",
+      "name": "Building 015",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 15.039421,
+        "y": 13.329609,
+        "z": 14.282547
+      },
+      "placeholder_color": "#6A6880",
+      "model": "buildings/castle.glb"
+    },
+    {
+      "id": "BLD-016",
+      "name": "Building 016",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 17.111849,
+        "y": 17.697659,
+        "z": 16.082039
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-017",
+      "name": "Building 017",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 13.272901,
+        "y": 22.383633,
+        "z": 14.342022
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-018",
+      "name": "Building 018",
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": -15
+      },
+      "size": {
+        "x": 17.040398,
+        "y": 20.596558,
+        "z": 16.900484
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-019",
+      "name": "Building 019",
+      "position": {
+        "x": -75,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 15.04172,
+        "y": 33.686684,
+        "z": 17.00649
+      },
+      "placeholder_color": "#65736A"
+    },
+    {
+      "id": "BLD-020",
+      "name": "Building 020",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 15.017679,
+        "y": 28.339222,
+        "z": 13.443197
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-021",
+      "name": "Building 021",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 17.116203,
+        "y": 21.280716,
+        "z": 17.337824
+      },
+      "placeholder_color": "#7B7770"
+    },
+    {
+      "id": "BLD-022",
+      "name": "Building 022",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 14.994928,
+        "y": 39.840836,
+        "z": 16.181196
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-023",
+      "name": "Building 023",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 13.963284,
+        "y": 21.2952,
+        "z": 16.573069
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-024",
+      "name": "Building 024",
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": 15
+      },
+      "size": {
+        "x": 16.836746,
+        "y": 34.869728,
+        "z": 13.882018
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-025",
+      "name": "Building 025",
+      "position": {
+        "x": -75,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 14.486644,
+        "y": 26.06032,
+        "z": 17.28424
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-026",
+      "name": "Building 026",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 13.061825,
+        "y": 23.684116,
+        "z": 17.419165
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-027",
+      "name": "Building 027",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 17.138767,
+        "y": 30.004238,
+        "z": 17.129776
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-028",
+      "name": "Building 028",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 16.332752,
+        "y": 24.572344,
+        "z": 15.872133
+      },
+      "placeholder_color": "#7B7770"
+    },
+    {
+      "id": "BLD-029",
+      "name": "Building 029",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 13.688377,
+        "y": 40.03957,
+        "z": 14.130062
+      },
+      "placeholder_color": "#65736A"
+    },
+    {
+      "id": "BLD-030",
+      "name": "Building 030",
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": 45
+      },
+      "size": {
+        "x": 14.464087,
+        "y": 15.754711,
+        "z": 13.00635
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-031",
+      "name": "Building 031",
+      "position": {
+        "x": -75,
+        "y": 0,
+        "z": 75
+      },
+      "size": {
+        "x": 13.817944,
+        "y": 42.71092,
+        "z": 13.376423
+      },
+      "placeholder_color": "#66758A"
+    },
+    {
+      "id": "BLD-032",
+      "name": "Building 032",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": 75
+      },
+      "size": {
+        "x": 13.9710865,
+        "y": 14.18446,
+        "z": 17.460236
+      },
+      "placeholder_color": "#596B73"
+    },
+    {
+      "id": "BLD-033",
+      "name": "Building 033",
+      "position": {
+        "x": -15,
+        "y": 0,
+        "z": 75
+      },
+      "size": {
+        "x": 13.500156,
+        "y": 30.747612,
+        "z": 17.18441
+      },
+      "placeholder_color": "#7B7770"
+    },
+    {
+      "id": "BLD-034",
+      "name": "Building 034",
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 75
+      },
+      "size": {
+        "x": 13.647695,
+        "y": 43.53265,
+        "z": 14.131068
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-035",
+      "name": "Building 035",
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": 75
+      },
+      "size": {
+        "x": 14.076846,
+        "y": 37.010395,
+        "z": 13.702002
+      },
+      "placeholder_color": "#6A6880"
+    },
+    {
+      "id": "BLD-036",
+      "name": "Building 036",
+      "position": {
+        "x": 75,
+        "y": 0,
+        "z": 75
+      },
+      "size": {
+        "x": 15.951679,
+        "y": 31.332302,
+        "z": 16.075369
+      },
+      "placeholder_color": "#6A6880"
+    }
+  ]
+}
